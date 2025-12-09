@@ -1,0 +1,15 @@
+# Python / project
+venv/
+data/
+models/
+__pycache__/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large/derived files
+*.pkl
+*.joblib
+*.csv
+*.zip
+.DS_Store

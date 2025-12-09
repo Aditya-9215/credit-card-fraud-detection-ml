@@ -1,0 +1,17 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+xgboost
+fastapi
+uvicorn
+joblib
+fastapi
+uvicorn
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
